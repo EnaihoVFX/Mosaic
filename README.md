@@ -1,70 +1,135 @@
-# Getting Started with Create React App
+# Mosaic - AI-Powered Crypto Analysis Platform
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A sophisticated React application that provides real-time cryptocurrency analysis using AI agents, interactive charts, and comprehensive market insights.
 
-## Available Scripts
+## 🚀 Features
 
-In the project directory, you can run:
+### 🤖 AI-Powered Analysis
+- **Multi-Agent System**: Market Analyst, Data Researcher, and Valuation Expert
+- **Real-time Processing**: Live analysis with progress tracking
+- **Comprehensive Reports**: Technical, fundamental, and risk analysis
 
-### `npm start`
+### 📊 Interactive Charts
+- **Real-time Data**: Integration with CoinGecko API
+- **Candlestick Charts**: Historical and prediction data visualization
+- **Technical Indicators**: RSI, MACD, Support/Resistance levels
+- **Price Predictions**: AI-generated 7-day forecasts
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### 💬 Intelligent Chat Interface
+- **Natural Language Processing**: Ask questions about crypto valuations
+- **Contextual Responses**: AI-powered analysis and recommendations
+- **Interactive Reports**: Expandable analysis sections
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### 🎨 Modern UI/UX
+- **Dark Theme**: Sleek, professional interface
+- **Smooth Animations**: Engaging user experience
+- **Responsive Design**: Works on desktop and mobile
+- **Real-time Updates**: Live data and progress indicators
 
-### `npm test`
+## 🛠️ Technology Stack
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- **Frontend**: React 19.1.1
+- **Styling**: CSS3 with advanced animations
+- **Data**: CoinGecko API integration
+- **Charts**: Custom candlestick implementation
+- **State Management**: React Hooks
 
-### `npm run build`
+## 📦 Installation
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/yourusername/mosaic.git
+   cd mosaic
+   ```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+3. **Start the development server**
+   ```bash
+   npm start
+   ```
 
-### `npm run eject`
+4. **Open your browser**
+   Navigate to `http://localhost:3000`
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## 🎯 Usage
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### Getting Started
+1. Open the application in your browser
+2. Type your crypto analysis question in the chat input
+3. Watch as AI agents work on your request
+4. View the comprehensive analysis report with charts
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### Example Questions
+- "What's the current valuation of Bitcoin?"
+- "Analyze Ethereum's technical indicators"
+- "What are the risk factors for Solana?"
+- "Show me the market sentiment for crypto"
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 📈 Features in Detail
 
-## Learn More
+### AI Agent System
+- **Market Analyst**: Analyzes price trends and technical patterns
+- **Data Researcher**: Gathers market data from multiple sources
+- **Valuation Expert**: Computes valuations using multiple models
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### Analysis Components
+- **Market Overview**: Current price, volume, market cap
+- **Technical Analysis**: RSI, MACD, support/resistance levels
+- **Fundamental Analysis**: NVT ratio, MVRV, active addresses
+- **Risk Assessment**: Volatility, liquidity, regulatory risks
+- **Valuation Models**: Stock-to-Flow, Metcalfe's Law, NVT Model
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### Chart Features
+- **Historical Data**: 30-day price movement
+- **Prediction Data**: 7-day AI-generated forecasts
+- **Interactive Elements**: Hover effects and tooltips
+- **Multiple Timeframes**: 1D, 1W, 1M views
 
-### Code Splitting
+## 🔧 Development
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+### Project Structure
+```
+mosaic/
+├── public/          # Static assets
+├── src/
+│   ├── App.js       # Main application component
+│   ├── App.css      # Styles and animations
+│   └── index.js     # Application entry point
+└── package.json     # Dependencies and scripts
+```
 
-### Analyzing the Bundle Size
+### Available Scripts
+- `npm start`: Runs the app in development mode
+- `npm test`: Launches the test runner
+- `npm run build`: Builds the app for production
+- `npm run eject`: Ejects from Create React App
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## 🤝 Contributing
 
-### Making a Progressive Web App
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## 📝 License
 
-### Advanced Configuration
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+## 🙏 Acknowledgments
 
-### Deployment
+- **CoinGecko API**: For real-time cryptocurrency data
+- **React Community**: For the amazing framework
+- **AI/ML Community**: For inspiration in AI-powered analysis
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+## 📞 Support
 
-### `npm run build` fails to minify
+If you have any questions or need support, please open an issue on GitHub.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+---
+
+**Built with ❤️ using React and modern web technologies**
